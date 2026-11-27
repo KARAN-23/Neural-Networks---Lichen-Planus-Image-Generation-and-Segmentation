@@ -1,0 +1,21 @@
+1. Data set Collection for Lichen Planus    
+2. Cropping and  Cleaning 
+3. Image Annotation using labelme
+4. GAN :
+    1. DC GAN (FAST-AI)
+    2. GAN Linear Layers
+    3. W-gan
+    4. Style GAN
+    5. PIx2Pix 
+5. UNET  
+6. Classification - Binary and Multiclass 
+7. Report and Metrics 
+8. Web 
+
+
+
+This work is combined effort of :
+
+1. Dhriti Bhasin (co19321) : Report, Image Processing for Pix2Pix, Pix2pix, GAN Fastai
+2. Karan (co19332) : Report , Style Gan, Classification, GAN Linear-Layer
+3. Kriti Aggarwal (co19335) : Data Collection, Annotation using Label Me, UNET, DC-wgan
